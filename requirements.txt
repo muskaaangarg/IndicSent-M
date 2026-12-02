@@ -1,0 +1,8 @@
+PyTorch: Model training
+Torchvision: ResNet-50
+Transformers:	XLM-RoBERTa
+SentencePiece:	Tokenisation
+Scikit-learn:	Evaluation metrics
+Pandas, NumPy:	Data handling
+Matplotlib, Seaborn:	Graphs
+Pillow:	Image processing
